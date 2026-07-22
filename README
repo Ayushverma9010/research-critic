@@ -1,0 +1,401 @@
+<div align="center">
+
+# 🔬 AI Scientific Mentor
+
+### 🧠 An AI system that challenges ideas before they become wrong assumptions
+
+<p>
+<img src="https://img.shields.io/badge/AI-Scientific%20Reasoning-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/RAG-Literature%20Intelligence-purple?style=for-the-badge">
+<img src="https://img.shields.io/badge/Research-Assistant-green?style=for-the-badge">
+<img src="https://img.shields.io/github/stars/YOUR_USERNAME/research-critic?style=for-the-badge">
+</p>
+
+</div>
+
+
+---
+
+<div align="center">
+
+<img src="assets/banner.png" width="850">
+
+</div>
+
+
+# 🌌 What is AI Scientific Mentor?
+
+> "A researcher should not have an AI that agrees with them.  
+> They need an AI that challenges them."
+
+AI Scientific Mentor is a research reasoning engine that behaves like a skeptical PhD advisor.
+
+Instead of:
+
+```
+User idea
+    ↓
+AI answer
+```
+
+It creates:
+
+```
+User idea
+
+      ↓
+
+🧠 Claim Analysis
+
+      ↓
+
+🔍 Hidden Assumption Detection
+
+      ↓
+
+📚 Scientific Literature Search
+
+      ↓
+
+⚔️ Contradiction Finding
+
+      ↓
+
+🧪 Evidence Evaluation
+
+      ↓
+
+🎓 Expert Mentor Response
+```
+
+
+---
+
+# 🚨 The Problem
+
+<div>
+
+Most AI systems optimize for:
+
+```
+Answering the question
+```
+
+Scientists need:
+
+```
+Questioning the assumption behind the question
+```
+
+</div>
+
+
+Example:
+
+
+<table>
+<tr>
+<td width="50%">
+
+### ❌ Normal AI
+
+</td>
+
+<td width="50%">
+
+### ✅ Scientific Mentor
+
+</td>
+</tr>
+
+
+<tr>
+
+<td>
+
+"Paracetamol has anti-inflammatory properties which may help cancer research..."
+
+</td>
+
+
+<td>
+
+```
+Claim:
+Paracetamol cures cancer
+
+Evidence:
+No clinical proof
+
+Problem:
+Mechanism ≠ cure
+
+Verdict:
+Unsupported
+```
+
+</td>
+
+</tr>
+
+</table>
+
+
+---
+
+# 🧠 Multi-Agent Reasoning System
+
+
+<div align="center">
+
+<img src="assets/agent-flow.png" width="800">
+
+</div>
+
+
+The system uses multiple reasoning roles:
+
+
+| Agent | Purpose |
+|-|-|
+| 🧬 Claim Analyzer | Breaks down the user's statement |
+| 🔍 Assumption Detector | Finds hidden beliefs |
+| 📚 Evidence Agent | Searches literature |
+| ⚔️ Contradiction Finder | Looks for opposing evidence |
+| 🧪 Evidence Judge | Rates quality |
+| 💡 Research Advisor | Suggests next experiments |
+| 🎓 Expert Reviewer | Final scientific judgement |
+
+
+
+---
+
+# 📚 Literature Intelligence Pipeline
+
+
+<div align="center">
+
+<img src="assets/research-pipeline.png" width="850">
+
+</div>
+
+
+Future pipeline:
+
+
+```
+100+ Scientific Papers
+
+          ↓
+
+PDF Extraction
+
+          ↓
+
+Section Understanding
+
+          ↓
+
+Embeddings
+
+          ↓
+
+Scientific Knowledge Base
+
+          ↓
+
+Research Reasoning
+```
+
+
+---
+
+# 🔬 Example
+
+
+### Question:
+
+```
+Does PD-L1 overexpression cause immunotherapy resistance?
+```
+
+
+AI response:
+
+
+<div style="background:#111827;padding:20px;border-radius:15px">
+
+
+## Direct conclusion
+
+The hypothesis is partially supported.
+
+## Hidden assumption
+
+The claim assumes PD-L1 expression alone determines resistance.
+
+## Missing factors
+
+- tumor microenvironment
+- T-cell exhaustion
+- alternative immune pathways
+
+## Verdict
+
+⚠️ PARTIALLY SUPPORTED
+
+</div>
+
+
+---
+
+# 🏗️ System Architecture
+
+
+```
+                 Streamlit Interface
+
+                         |
+
+                         ↓
+
+              Scientific Reasoning Engine
+
+
+          ┌──────────────┴──────────────┐
+
+
+          Retrieval System          AI Critic
+
+
+          |                         |
+
+
+  PubMed / Scholar             LLM Reasoning
+
+
+          |
+
+
+  Papers → Evidence → Decision
+
+```
+
+
+
+---
+
+# ⚙️ Technology Stack
+
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,github,vscode"/>
+
+</div>
+
+
+| Component | Technology |
+|-|-|
+| UI | Streamlit |
+| Language | Python |
+| AI Models | OpenAI / Gemini / Groq |
+| Retrieval | Semantic Scholar, PubMed, OpenAlex |
+| Future Memory | ChromaDB |
+| PDF Processing | PyMuPDF |
+
+
+---
+
+# 🚀 Roadmap
+
+
+```
+2026
+
+✅ Scientific Critic
+✅ Literature Retrieval
+✅ Evidence Evaluation
+
+
+        ↓
+
+
+🔄 PDF Understanding
+
+        ↓
+
+
+🔄 100+ Paper Analysis
+
+        ↓
+
+
+🔄 Research Memory
+
+        ↓
+
+
+🔄 AI PhD Mentor
+```
+
+
+---
+
+# 🎯 Research Areas
+
+
+<div align="center">
+
+
+🧬 Biology
+
+🧪 Medicine
+
+🚀 Biotechnology
+
+🤖 AI Research
+
+🌎 Climate Science
+
+
+</div>
+
+
+---
+
+# 🧪 Philosophy
+
+
+<div align="center">
+
+
+## "The goal is not to make AI agree with humans.
+
+## The goal is to make AI help humans think better."
+
+
+</div>
+
+
+---
+
+# ⭐ Future Vision
+
+
+Imagine having a PhD mentor that:
+
+✔ challenges weak ideas  
+✔ finds forgotten papers  
+✔ identifies missing experiments  
+✔ detects scientific overconfidence  
+✔ helps discover research opportunities  
+
+
+---
+
+<div align="center">
+
+## ⭐ If you believe science needs better AI reasoning, star this repository.
+
+</div>
