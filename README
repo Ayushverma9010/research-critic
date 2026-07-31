@@ -1,401 +1,233 @@
-<div align="center">
+# AI Scientific Mentor
 
-# 🔬 AI Scientific Mentor
+An AI-powered scientific reasoning system that evaluates claims, identifies hidden assumptions, retrieves supporting and opposing evidence, and provides structured research guidance.
 
-### 🧠 An AI system that challenges ideas before they become wrong assumptions
-
-<p>
-<img src="https://img.shields.io/badge/AI-Scientific%20Reasoning-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/RAG-Literature%20Intelligence-purple?style=for-the-badge">
-<img src="https://img.shields.io/badge/Research-Assistant-green?style=for-the-badge">
-<img src="https://img.shields.io/github/stars/YOUR_USERNAME/research-critic?style=for-the-badge">
-</p>
-
-</div>
-
+Rather than simply answering questions, the system encourages critical thinking by challenging hypotheses and evaluating the strength of available scientific evidence.
 
 ---
 
-<div align="center">
+## Overview
 
-<img src="assets/banner.png" width="850">
+Traditional AI assistants are optimized to answer questions.
 
-</div>
+Scientific research requires something different:
 
+- Identifying hidden assumptions
+- Evaluating evidence quality
+- Finding contradictory studies
+- Distinguishing hypotheses from established facts
+- Suggesting directions for further investigation
 
-# 🌌 What is AI Scientific Mentor?
-
-> "A researcher should not have an AI that agrees with them.  
-> They need an AI that challenges them."
-
-AI Scientific Mentor is a research reasoning engine that behaves like a skeptical PhD advisor.
-
-Instead of:
-
-```
-User idea
-    ↓
-AI answer
-```
-
-It creates:
-
-```
-User idea
-
-      ↓
-
-🧠 Claim Analysis
-
-      ↓
-
-🔍 Hidden Assumption Detection
-
-      ↓
-
-📚 Scientific Literature Search
-
-      ↓
-
-⚔️ Contradiction Finding
-
-      ↓
-
-🧪 Evidence Evaluation
-
-      ↓
-
-🎓 Expert Mentor Response
-```
-
+AI Scientific Mentor is designed to support this research workflow.
 
 ---
 
-# 🚨 The Problem
-
-<div>
-
-Most AI systems optimize for:
+## Core Workflow
 
 ```
-Answering the question
+Research Question
+        │
+        ▼
+Claim Analysis
+        │
+        ▼
+Assumption Detection
+        │
+        ▼
+Literature Retrieval
+        │
+        ▼
+Supporting & Contradictory Evidence
+        │
+        ▼
+Evidence Quality Assessment
+        │
+        ▼
+Research Recommendations
+        │
+        ▼
+Scientific Review
 ```
-
-Scientists need:
-
-```
-Questioning the assumption behind the question
-```
-
-</div>
-
-
-Example:
-
-
-<table>
-<tr>
-<td width="50%">
-
-### ❌ Normal AI
-
-</td>
-
-<td width="50%">
-
-### ✅ Scientific Mentor
-
-</td>
-</tr>
-
-
-<tr>
-
-<td>
-
-"Paracetamol has anti-inflammatory properties which may help cancer research..."
-
-</td>
-
-
-<td>
-
-```
-Claim:
-Paracetamol cures cancer
-
-Evidence:
-No clinical proof
-
-Problem:
-Mechanism ≠ cure
-
-Verdict:
-Unsupported
-```
-
-</td>
-
-</tr>
-
-</table>
-
 
 ---
 
-# 🧠 Multi-Agent Reasoning System
+## Example
 
+### Input
 
-<div align="center">
+> Does PD-L1 overexpression cause resistance to immunotherapy?
 
-<img src="assets/agent-flow.png" width="800">
+### Analysis
 
-</div>
+**Claim**
 
+PD-L1 overexpression contributes to immunotherapy resistance.
 
-The system uses multiple reasoning roles:
+**Hidden Assumptions**
 
+- PD-L1 expression alone determines treatment response.
+- Other biological mechanisms have negligible impact.
 
-| Agent | Purpose |
-|-|-|
-| 🧬 Claim Analyzer | Breaks down the user's statement |
-| 🔍 Assumption Detector | Finds hidden beliefs |
-| 📚 Evidence Agent | Searches literature |
-| ⚔️ Contradiction Finder | Looks for opposing evidence |
-| 🧪 Evidence Judge | Rates quality |
-| 💡 Research Advisor | Suggests next experiments |
-| 🎓 Expert Reviewer | Final scientific judgement |
+**Evidence Review**
 
+Current literature suggests that PD-L1 expression is associated with treatment response in some contexts, but resistance is influenced by multiple biological factors including:
 
-
----
-
-# 📚 Literature Intelligence Pipeline
-
-
-<div align="center">
-
-<img src="assets/research-pipeline.png" width="850">
-
-</div>
-
-
-Future pipeline:
-
-
-```
-100+ Scientific Papers
-
-          ↓
-
-PDF Extraction
-
-          ↓
-
-Section Understanding
-
-          ↓
-
-Embeddings
-
-          ↓
-
-Scientific Knowledge Base
-
-          ↓
-
-Research Reasoning
-```
-
-
----
-
-# 🔬 Example
-
-
-### Question:
-
-```
-Does PD-L1 overexpression cause immunotherapy resistance?
-```
-
-
-AI response:
-
-
-<div style="background:#111827;padding:20px;border-radius:15px">
-
-
-## Direct conclusion
-
-The hypothesis is partially supported.
-
-## Hidden assumption
-
-The claim assumes PD-L1 expression alone determines resistance.
-
-## Missing factors
-
-- tumor microenvironment
+- Tumor microenvironment
 - T-cell exhaustion
-- alternative immune pathways
+- Alternative immune escape pathways
+- Patient-specific molecular characteristics
 
-## Verdict
+**Conclusion**
 
-⚠️ PARTIALLY SUPPORTED
-
-</div>
-
+The claim is partially supported by current evidence but should not be considered sufficient on its own.
 
 ---
 
-# 🏗️ System Architecture
-
-
-```
-                 Streamlit Interface
-
-                         |
-
-                         ↓
-
-              Scientific Reasoning Engine
-
-
-          ┌──────────────┴──────────────┐
-
-
-          Retrieval System          AI Critic
-
-
-          |                         |
-
-
-  PubMed / Scholar             LLM Reasoning
-
-
-          |
-
-
-  Papers → Evidence → Decision
+## System Architecture
 
 ```
-
-
+                    Streamlit Interface
+                            │
+                            ▼
+                 Scientific Reasoning Engine
+                            │
+      ┌─────────────────────┴─────────────────────┐
+      │                                           │
+Literature Retrieval                     Reasoning Engine
+      │                                           │
+PubMed • Semantic Scholar • OpenAlex             LLM
+      │                                           │
+      └─────────────────────┬─────────────────────┘
+                            ▼
+                 Scientific Evaluation
+```
 
 ---
 
-# ⚙️ Technology Stack
+## Multi-Agent Design
 
+| Component | Responsibility |
+|------------|----------------|
+| Claim Analyzer | Extracts scientific claims |
+| Assumption Detector | Identifies implicit assumptions |
+| Literature Retriever | Collects relevant publications |
+| Contradiction Analyzer | Finds conflicting evidence |
+| Evidence Evaluator | Assesses evidence quality |
+| Research Advisor | Suggests future experiments |
+| Scientific Reviewer | Produces the final assessment |
 
-<div align="center">
+---
 
-<img src="https://skillicons.dev/icons?i=python,github,vscode"/>
+## Literature Pipeline
 
-</div>
+```
+Scientific Papers
+        │
+        ▼
+PDF Extraction
+        │
+        ▼
+Section Parsing
+        │
+        ▼
+Embedding Generation
+        │
+        ▼
+Knowledge Base
+        │
+        ▼
+Scientific Reasoning
+```
 
+---
 
-| Component | Technology |
-|-|-|
-| UI | Streamlit |
+## Technology Stack
+
+| Category | Technology |
+|----------|------------|
 | Language | Python |
-| AI Models | OpenAI / Gemini / Groq |
-| Retrieval | Semantic Scholar, PubMed, OpenAlex |
-| Future Memory | ChromaDB |
+| Interface | Streamlit |
+| Models | OpenAI, Gemini, Groq |
+| Retrieval | PubMed, Semantic Scholar, OpenAlex |
+| Vector Database | ChromaDB *(planned)* |
 | PDF Processing | PyMuPDF |
 
+---
+
+## Roadmap
+
+### Completed
+
+- Scientific claim analysis
+- Assumption detection
+- Literature retrieval
+- Evidence evaluation
+- Structured reasoning pipeline
+
+### In Progress
+
+- PDF understanding
+- Multi-paper synthesis
+- Persistent research memory
+- Citation-aware reasoning
+
+### Planned
+
+- Large-scale literature indexing
+- Automated hypothesis generation
+- Experiment recommendation engine
+- AI-powered PhD research assistant
 
 ---
 
-# 🚀 Roadmap
+## Research Domains
 
+The framework is intended for applications in:
 
-```
-2026
-
-✅ Scientific Critic
-✅ Literature Retrieval
-✅ Evidence Evaluation
-
-
-        ↓
-
-
-🔄 PDF Understanding
-
-        ↓
-
-
-🔄 100+ Paper Analysis
-
-        ↓
-
-
-🔄 Research Memory
-
-        ↓
-
-
-🔄 AI PhD Mentor
-```
-
+- Biology
+- Medicine
+- Biotechnology
+- Artificial Intelligence
+- Climate Science
+- Computational Research
 
 ---
 
-# 🎯 Research Areas
+## Philosophy
 
+Scientific progress depends on rigorous questioning rather than agreement.
 
-<div align="center">
+This project is built around the idea that an AI research assistant should:
 
-
-🧬 Biology
-
-🧪 Medicine
-
-🚀 Biotechnology
-
-🤖 AI Research
-
-🌎 Climate Science
-
-
-</div>
-
+- Challenge unsupported assumptions
+- Present conflicting evidence
+- Distinguish speculation from evidence
+- Encourage critical thinking
+- Support transparent scientific reasoning
 
 ---
 
-# 🧪 Philosophy
+## Future Vision
 
+The long-term goal is to build an AI research assistant capable of acting as a scientific collaborator by:
 
-<div align="center">
-
-
-## "The goal is not to make AI agree with humans.
-
-## The goal is to make AI help humans think better."
-
-
-</div>
-
+- Reviewing hypotheses
+- Summarizing literature
+- Identifying research gaps
+- Suggesting experiments
+- Evaluating evidence objectively
+- Supporting reproducible scientific research
 
 ---
 
-# ⭐ Future Vision
+## Contributing
 
+Contributions are welcome.
 
-Imagine having a PhD mentor that:
-
-✔ challenges weak ideas  
-✔ finds forgotten papers  
-✔ identifies missing experiments  
-✔ detects scientific overconfidence  
-✔ helps discover research opportunities  
-
+If you are interested in scientific AI, retrieval-augmented generation, biomedical NLP, or research automation, feel free to open an issue or submit a pull request.
 
 ---
 
-<div align="center">
+## License
 
-## ⭐ If you believe science needs better AI reasoning, star this repository.
-
-</div>
+This project is released under the MIT License.
